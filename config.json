@@ -1,0 +1,22 @@
+{
+    "name": "Setvalue On Save",
+    "description": "Adds the @SETVALUE-ONSAVE action tag. It works like @SETVALUE, but sets the field's value on the server when a data entry form or survey is saved, so the value is updated every time the form is saved, even if nobody opens the field. Supports piping, checkboxes, repeating instruments and repeating events.",
+    "namespace": "ISLH\\SetvalueOnsaveModule",
+    "framework-version": 16,
+    "compatibility": {
+        "redcap-version-min": "14.6.4"
+    },
+    "authors": [
+        {
+            "name": "David Cherry",
+            "email": "david.cherry@islandhealth.ca",
+            "institution": "Island Health"
+        }
+    ],
+    "action-tags": [
+        {
+            "tag": "@SETVALUE-ONSAVE",
+            "description": "Works like @SETVALUE, but sets the field's value when the form or survey is saved. Format: @SETVALUE-ONSAVE='value', where the value can include piping, e.g. @SETVALUE-ONSAVE='[visit_date]'. For radio, dropdown, yes/no and checkbox fields the value must be the option code(s), so pipe with :value, e.g. '[other_field:value]'. Checkboxes take a comma-separated list of codes, e.g. '1, 3'. Do a Save &amp; Stay to check the tag is working; the field can then be hidden if desired."
+        }
+    ]
+}
